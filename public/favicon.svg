@@ -1,0 +1,106 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:xodm="http://www.corel.com/coreldraw/odm/2003"
+  xml:space="preserve"
+  width="27.6394mm"
+  height="18.7805mm"
+  version="1.1"
+  style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+  viewBox="0 0 2763.94 1878.05"
+>
+  <div
+    xmlns=""
+    id="in-page-channel-node-id"
+    data-channel-name="in_page_channel_I34J1f"
+  />
+  <defs>
+    <style type="text/css">
+      .fil0 {
+        fill: #076CFC;
+        fill-rule: nonzero
+      }
+
+      .fil2 {
+        fill: #AAF2D3;
+        fill-rule: nonzero
+      }
+
+      .fil3 {
+        fill: white;
+        fill-rule: nonzero
+      }
+
+      .fil1 {
+        fill: url(#id0);
+        fill-rule: nonzero
+      }
+    </style>
+    <linearGradient
+      id="id0"
+      gradientUnits="userSpaceOnUse"
+      x1="146.23"
+      y1="321.7"
+      x2="2763.62"
+      y2="321.7"
+    >
+      <stop
+        offset="0"
+        style="stop-opacity:1; stop-color:#AAF2D3"
+      />
+      <stop
+        offset="0.129412"
+        style="stop-opacity:1; stop-color:#A4EDD4"
+      />
+      <stop
+        offset="0.290196"
+        style="stop-opacity:1; stop-color:#93DFD8"
+      />
+      <stop
+        offset="0.478431"
+        style="stop-opacity:1; stop-color:#78C9DF"
+      />
+      <stop
+        offset="0.678431"
+        style="stop-opacity:1; stop-color:#52AAE8"
+      />
+      <stop
+        offset="0.890196"
+        style="stop-opacity:1; stop-color:#2383F4"
+      />
+      <stop
+        offset="1"
+        style="stop-opacity:1; stop-color:#076CFC"
+      />
+    </linearGradient>
+  </defs>
+  <g id="Слой_x0020_1">
+    <metadata id="CorelCorpID_0Corel-Layer" />
+    <g id="_1865244098176">
+      <polygon
+        class="fil0"
+        points="2763.94,1483.47 -0,1878.05 -0,752.62 2763.94,358.04 "
+      />
+      <polygon
+        class="fil1"
+        points="153.43,394.58 613.84,665.02 2763.92,358.05 153.43,0 "
+      />
+      <polygon
+        class="fil2"
+        points="2457.06,315.98 153.43,0 2457.06,0 "
+      />
+      <polygon
+        class="fil3"
+        points="306.86,1015.76 449.77,995.67 804.82,1302.26 807.83,1301.88 807.83,945.33 931.21,927.96 931.21,1439.55 788.29,1459.64 433.25,1153.04 430.24,1153.42 430.24,1509.98 306.86,1527.35 "
+      />
+      <polygon
+        class="fil3"
+        points="1018.24,913.51 1190.56,889.28 1390.66,1242.55 1393.67,1242.17 1593.77,832.57 1764.49,808.53 1764.49,1320.11 1633.59,1338.52 1633.59,998.49 1630.58,998.87 1452.26,1363.96 1329.63,1381.24 1150.55,1066.38 1147.55,1066.76 1147.55,1406.78 1018.15,1425 1018.15,913.42 "
+      />
+      <polygon
+        class="fil3"
+        points="2326.14,1032.67 1982.36,1081.02 1982.36,1287.14 1851.46,1305.54 1851.46,793.96 1982.36,775.56 1982.36,972.66 2326.14,924.3 2326.14,727.2 2457.05,708.79 2457.05,1220.37 2326.14,1238.78 "
+      />
+    </g>
+  </g>
+</svg>
